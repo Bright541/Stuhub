@@ -1,0 +1,1 @@
+CREATE TYPE "public"."userRole" AS ENUM('TEACHER', 'STUDENT');
